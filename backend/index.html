@@ -1,0 +1,137 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>CareClarify</title>
+<style>
+*{box-sizing:border-box}body{margin:0;background:#f3f7f6;color:#153739;font:16px/1.55 system-ui}main,header{max-width:1060px;margin:auto;padding:22px}header{display:flex;align-items:center;gap:12px}header b{font-size:22px;letter-spacing:-1px}header i{background:#09766d;color:white;border-radius:12px;font:bold 29px/40px system-ui;width:40px;text-align:center}a{color:#07685e;margin-left:auto}nav{display:flex;gap:6px;flex-wrap:wrap;border-bottom:1px solid #cadcda;padding-bottom:14px}button,select{font:600 14px system-ui;color:#175c58;padding:12px 16px;border:0;border-radius:9px;background:#e2eeeb;cursor:pointer}button.active,button.primary{background:#086c62;color:white}button:hover{filter:brightness(.94)}button:disabled{opacity:.5}h1{font-size:clamp(27px,5vw,40px);letter-spacing:-1.5px;margin:26px 0 0}h2{font-size:19px;margin:0 0 16px}p{margin:6px 0 20px;color:#496567}.grid{display:grid;grid-template-columns:1fr 1fr;gap:18px}article{padding:24px;background:white;border:1px solid #d9e6e3;border-radius:18px;min-width:0}textarea,input,select{width:100%;border:1px solid #bdd2cf;border-radius:10px;padding:12px;margin-bottom:12px;font:16px/1.6 system-ui;background:#fafcfb}textarea{min-height:225px}small,footer{color:#53706e;display:block;margin:14px 0;font-size:14px}summary{cursor:pointer;color:#086c62;font-weight:600;margin:12px 0}pre{white-space:pre-wrap;overflow-wrap:anywhere}section{margin-top:10px}strong{color:#066d62}aside{border-top:1px solid #e1ece8;padding:9px 0}svg{max-width:100%}footer{padding-top:16px} @media(max-width:720px){.grid{grid-template-columns:1fr}article{padding:16px}}
+label{display:block;font-weight:600;margin:0 0 6px}button:focus-visible,a:focus-visible{outline:3px solid #c67d25} .intro{padding:18px 22px;background:#e0efeb;border-radius:14px;margin-bottom:18px}.intro p{margin:3px 0 0}.intro strong{font-size:19px} .steps{padding-left:21px;margin:8px 0 18px}.steps li{margin:7px 0}textarea{min-height:196px}.actions{display:flex;gap:7px;flex-wrap:wrap}button{min-height:42px}#guide,#answer{overflow-wrap:anywhere} .hint{background:#f0f6f5;padding:12px;border-radius:10px;font-size:15px} [hidden]{display:none!important}summary{overflow-wrap:anywhere} nav button{flex:auto}header{padding-bottom:0}details pre{max-height:300px;overflow:auto} 
+
+header{padding-top:19px;padding-bottom:18px}header nav{margin-left:24px;border:0;padding:0}header button{background:transparent}header button.active{color:#05675f;background:#dcefea}#listen{margin-left:auto;border:1px solid #b8d6d0;color:#05675f}main{padding-top:0}body{background:#f3f7f6}header:before{content:'';position:absolute;inset:0 0 auto;height:78px;background:white;z-index:-1;border-bottom:1px solid #dce7e5}
+h1{font-size:clamp(27px,4vw,37px);letter-spacing:-1.1px;margin:28px 0 4px}p{max-width:720px;line-height:1.6}.grid{align-items:start}article{box-shadow:0 3px 12px #163c3805}textarea{min-height:208px;line-height:1.7;padding:15px;resize:vertical;color:#183f40}button{font-size:15px}button:hover{filter:brightness(.97)}.bar{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-bottom:15px}.bar h2,.bar label{font-size:19px;margin:0;font-weight:700}.bar button{margin-left:auto;padding:8px 12px}.muted{background:transparent;color:#476562}#go{flex:1}.bar:last-child{margin:0}#message:empty{display:none}.topic{color:#09695e;font-weight:700;margin:14px 0 6px}.pair{display:grid;grid-template-columns:1fr 1fr;gap:10px;overflow-wrap:anywhere}.pair div{padding:14px;background:#f3f6f6;border-radius:10px}.pair div+div{background:#e4f5ee;color:#114e42;font-weight:600}.pair small{font-size:13px;margin:0 0 6px;font-weight:600}#results{margin-top:20px;scroll-margin-top:14px}footer{display:flex;gap:15px;flex-wrap:wrap}footer a{white-space:nowrap}#help p{margin-bottom:12px}#help hr{border:0;border-top:1px solid #dfe9e7;margin:21px 0}#guide{font-size:14px;margin-top:16px}#note:focus,input:focus{outline:2px solid #0b8979}#message{color:#11675e}
+@media(max-width:760px){header{flex-wrap:wrap}header nav{order:3;margin:0;width:100%}header nav button{flex:1}header:before{height:76px}.grid,.pair{grid-template-columns:1fr}main,header{padding-left:14px;padding-right:14px}article{padding:17px}h1{margin-top:10px}#listen{font-size:13px;padding:8px}.pair{gap:4px}}
+ .examples{display:flex;gap:8px;flex-wrap:wrap}.examples button{font-size:14px;padding:9px 12px;text-align:left}#metrics{margin:20px 0}#models article{margin-bottom:15px}#models select{max-width:100%}#results .pair{border-bottom:1px solid #eef3f2;padding-bottom:12px}#guide:empty{display:none}button:focus-visible,summary:focus-visible,a:focus-visible{outline:3px solid #157e71;outline-offset:3px}#message{margin-bottom:0}button:disabled{cursor:wait}#answer details{border-top:1px solid #dce8e5}#answer summary{font-size:15px}section,article{overflow-wrap:anywhere}svg{width:100%}#metrics table{width:100%;border-collapse:collapse;text-align:left;font-size:14px}td,th{padding:8px;border-bottom:1px solid #dae7e4} @media(max-width:500px){header nav button{padding:10px 6px;font-size:14px}.bar label{font-size:17px}.bar{gap:6px}#metrics td,#metrics th{padding:5px}}
+</style>
+<header><i>+</i><b>CareClarify</b><nav><button id="home" onclick="location.hash='report'">Report explainer</button><button id="faq" onclick="location.hash='questions'">Ask a question</button></nav><button id="listen" onclick="speak()">&#9655; Listen</button></header>
+<main>
+<section id="report">
+<h1>Understand your discharge report</h1>
+<p>See what your hospital instructions mean in everyday words. Compare the original wording with the simpler version, or listen to it aloud.</p>
+<div class="grid" id="workspace">
+<article id="start"><div class="bar"><label for="note">Your discharge note</label><button onclick="exampleNote()">Use sample</button></div>
+<textarea id="note" maxlength="1500" placeholder="Paste the instructions from your report here, one per line." aria-describedby="privacy"></textarea>
+<small id="privacy">Use a fictional note without names or personal details.</small>
+<div class="bar"><button id="go" class="primary" onclick="explain()">Explain my note</button><button class="muted" onclick="edit(true)">Clear</button></div><small id="message" role="status"></small></article>
+<article id="help"><h2>What will I see?</h2><p>Each instruction appears beside its plain-language meaning. Here’s an example.</p>
+<div class="pair"><div><small>Original wording</small>Avoid strenuous exertion.</div><div><small>In simple words</small>Avoid hard exercise.</div></div><hr>
+<h2>Don’t have a note?</h2><p>Choose <b>Use sample</b>, then <b>Explain my note</b>. You’ll see instructions about medicines, food, activity, follow-up visits and warning signs.</p></article></div>
+<article hidden id="results"><div class="bar"><h2 tabindex="-1" id="resultTitle">Your note in simple words</h2><button id="readResult" onclick="speak()">&#9655; Listen</button></div><div id="pairs"></div><div id="guide"></div><details><summary>View response details</summary><div id="technical"></div></details></article>
+</section>
+<section hidden id="questions"><h1>Ask about the sample discharge packet</h1><p>Search a fictional hospital guide for practical details. This search doesn’t use the note you entered.</p>
+<div class="grid"><article><label for="q">Your question</label><input id="q" maxlength="1500" value="Where is the diet sheet?"><button class="primary" id="ask" onclick="submitText(this,'ask')">Ask question</button><small>Choose another question</small><div class="examples"><button>Where is my medicine list?</button><button>Where is shuttle pickup?</button><button>When is my follow-up visit?</button></div></article>
+<article><h2>Answer and sources</h2><div id="answer" role="status" aria-live="polite">Your answer will appear here. Open a source to check the original text.</div></article></div></section>
+<section hidden id="models"><h1>Model details</h1><p>Saved predictions from 20 test notes. Only the prefixes changed. Scores do not measure clinical accuracy.</p><div class="grid"><article><h2>Choose a test example</h2><select aria-label="Example" id="cases" onchange="show()"></select><div id="outputs"></div></article><article><h2>Training evidence</h2><select id="family" aria-label="Model" onchange="show()"><option value="encoder">Encoder</option><option value="decoder">Decoder</option><option value="seq2seq">Encoder–decoder</option></select><div id="chart"></div></article></div><article><h2>Language comparison</h2><details><summary>Compare token counts</summary><button onclick="compare(this)">English / Telugu / Hindi</button><pre id="tokens"></pre></details></article><article><h2>Retrieval evaluation</h2><div id="metrics">Loading results…</div></article><a href="/docs">API documentation</a></section>
+<footer><span>For explanation only. This tool cannot diagnose illness. Check unclear instructions with your doctor.</span><a href="#models">Model details</a></footer></main>
+<script>
+
+const $=id=>document.getElementById(id),esc=s=>String(s).replaceAll('&','&amp;').replaceAll('<','&lt;').replaceAll('>','&gt;'),pretty=o=>'<pre>'+esc(JSON.stringify(o,null,2))+'</pre>'
+let data
+
+function route(){
+ const tab=location.hash.slice(1),q=tab==='questions',m=tab==='models'
+ $('report').hidden=q||m;$('questions').hidden=!q;$('models').hidden=!m
+ $('home').classList.toggle('active',!q&&!m);$('faq').classList.toggle('active',q)
+ $('listen').hidden=q||m;stopVoice();window.scrollTo(0,0)
+}
+let reading='',voice,active=false
+const sampleText='Retain medication list.\nReview dietary instructions.\nAvoid strenuous exertion.\nAttend outpatient review on Friday.\nReport wound erythema.'
+function voiceLabel(text){$('listen').textContent=text;$('readResult').textContent=text}
+function stopVoice(){voice=null;if(window.speechSynthesis)speechSynthesis.cancel();voiceLabel('▷ Listen')}
+function speak(){
+ if(!window.speechSynthesis){alert('Read-aloud is unavailable in this browser.');return}
+ if(voice){stopVoice();return}
+ voice=new SpeechSynthesisUtterance(reading||'Choose Use sample, or enter one fictional instruction per line. Then click Explain my note. You will see the original words and the simple words together.')
+ const current=voice
+ voice.lang='en-IN';voice.rate=.87
+ voice.onend=()=>{if(voice===current)stopVoice()}
+ voice.onerror=()=>{if(voice===current){stopVoice();voiceLabel('Audio unavailable. Retry')}}
+ voiceLabel('Stop reading');speechSynthesis.speak(voice)
+}
+function edit(clear){
+ $('pairs').textContent='';$('technical').textContent='';$('guide').textContent=''
+ reading='';stopVoice();$('results').hidden=true;$('start').hidden=false;$('message').textContent=''
+ if(clear)$('note').value=''
+ $('note').focus()
+}
+function exampleNote(){
+ edit(false);$('note').value=data?.sample||sampleText
+ $('message').textContent='Sample ready. Click Explain my note.'
+ $('go').focus()
+}
+$('note').oninput=()=>{reading='';stopVoice();$('results').hidden=true;$('message').textContent=''}
+function simple(s){
+ for(const [a,b] of [['retain','keep'],['medication','medicine'],['dietary','food'],['strenuous exertion','hard exercise'],['attend outpatient review','go to your clinic visit'],['wound erythema','redness around the wound']])s=s.replace(new RegExp('\\b'+a+'\\b','gi'),b)
+ return s[0].toUpperCase()+s.slice(1)
+}
+async function explain(){
+ const text=$('note').value.trim()
+ if(!text){$('message').textContent='Click Use sample or type an instruction first.';$('note').focus();return}
+ if(active)return
+ active=true;reading='';stopVoice();$('results').hidden=true
+ const buttons=document.querySelectorAll('#start button,#note')
+ buttons.forEach(b=>b.disabled=true)
+ $('message').textContent='Reading your instructions. The first try can take up to a minute.'
+ $('go').textContent='Please wait...'
+ try{
+ const r=await fetch('/explain',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({text})})
+ if(!r.ok)throw Error()
+ const o=await r.json(),u=JSON.parse(r.headers.get('X-Usage')||'{}')
+ const labels={medicines:'Medicines',diet:'Food and drink',activity:'Daily activities',follow_up:'Next visit',red_flags:'Warning signs'}
+ let lines=text.split(/\r?\n/).map(s=>s.trim()).filter(Boolean),spoken=[]
+ $('pairs').innerHTML=lines.map(s=>{
+ const expected=simple(s),key=Object.keys(labels).find(k=>o[k]?.includes(expected))
+ const value=key?expected:s
+ spoken.push((labels[key]||'Please check')+'. '+value)
+ return '<div class="topic">'+(labels[key]||'Check original wording')+'</div><div class="pair"><div><small>Original report</small>'+esc(s)+'</div><div><small>'+(value===s?'Original wording kept':'In simple words')+'</small>'+esc(value)+'</div></div>'
+ }).join('')
+ let missing=Object.keys(labels).filter(k=>!o[k]?.length).map(k=>labels[k])
+ $('guide').textContent=(missing.length?'No instruction found for: '+missing.join(', ')+'. ':'')+(u.mode?.startsWith('Local example')?'Showing the built-in example because the AI response was unavailable or could not be verified.':'')
+ $('technical').innerHTML=pretty(o)+pretty(u)
+ reading=spoken.join('. ')+'. Check your report and ask your doctor about anything unclear.'
+ stopVoice();$('results').hidden=false;if(!$('report').hidden){$('resultTitle').focus({preventScroll:true});$('results').scrollIntoView({block:'start'})};$('message').textContent=''
+ }catch(e){$('message').textContent='We could not check this text. Try one instruction per line or use the sample. If the sample fails, reopen Open.cmd.'}
+ finally{buttons.forEach(b=>b.disabled=false);active=false;$('go').textContent='Explain my note'}
+}
+$('q').oninput=()=>{$('answer').textContent='Click Ask question to search the sample packet.'}
+$('q').onkeydown=e=>{if(e.key==='Enter')$('ask').click()}
+
+document.querySelectorAll('.examples button').forEach(b=>b.onclick=()=>{
+ $('q').value=b.textContent;$('q').oninput();$('q').focus()
+})
+async function compare(b){
+ b.disabled=true;$('tokens').textContent='Counting tokens for all three languages…'
+ try{
+  const r=await fetch('/tokens'),o=await r.json()
+  if(!r.ok)throw Error()
+  $('tokens').textContent=Object.entries(o).map(([phrase,n])=>phrase+' — '+(n??'unavailable')+' tokens').join('\n')+'\nIncludes model formatting.'
+ }catch{$('tokens').textContent='Token counts unavailable. Check the model connection and retry.'}
+ finally{b.disabled=false}
+}
+async function submitText(b){
+ const field=$('q'),out=$('answer'),original=field.value
+ if(!original.trim()){out.textContent='Type a question or choose one below.';field.focus();return}
+ b.disabled=true;out.textContent='Searching the sample packet…'
+ try{
+  const r=await fetch('/ask',{method:'POST',headers:{'Content-Type':'application/json'},body:JSON.stringify({text:original.trim()})})
+  if(!r.ok)throw Error()
+  const o=await r.json()
+  if(field.value!==original)return
+  const refused=o.mode==='Declined'
+  out.innerHTML=esc(o.answer)+'<small>'+esc(o.mode)+' · '+esc(o.store)+'</small><strong>'+(refused?'Closest matches only — no supporting source':'Sources in the sample packet')+'</strong>'+o.chunks.map((x,i)=>'<details '+(!refused&&!i?'open':'')+'><summary>['+(i+1)+'] '+esc(x.source)+' · '+x.score+'</summary>'+esc(x.text)+'</details>').join('')
+ }catch{if(field.value===original)out.textContent='Could not reach the packet. Check that CareClarify is running and try again.'}
+ finally{b.disabled=false}
+}
+function show(){
+ if(!data)return
+ let i=$('cases').selectedIndex,m=data.models[$('family').value],loss=m.loss,max=Math.max(...loss.flat())
+ $('outputs').innerHTML=Object.entries(data.models).map(([k,v],j)=>'<aside><strong>'+['Encoder · classify','Decoder · remind','Encoder–decoder · simplify'][j]+'</strong><br>'+esc(v.examples[i].output)+'</aside>').join('')
+ $('chart').innerHTML='<strong>'+Math.round(m.exact*100)+'% exact match</strong><small>Loss over 20 epochs · teal training / orange validation</small><svg viewBox="0 0 400 145">'+[0,1].map(j=>'<polyline fill="none" stroke="'+['#087267','#e68738'][j]+'" stroke-width="2" points="'+loss.map((l,i)=>(i*20+8)+','+(137-l[j]/max*130)).join(' ')+'"/>').join('')+'</svg>Final loss '+loss.at(-1).join(' / ')+'<details><summary>Attention · first example</summary>'+Object.entries(data.models.encoder.attention).map(([w,n])=>'<aside>'+esc(w)+' · '+(100*n).toFixed(1)+'%</aside>').join('')+'</details><details><summary>Sampling · first example</summary>'+data.models.decoder.samples.map(x=>'<aside>Temperature '+x.temperature+' · top-k '+x.k+' · top-p '+x.p+'<br>'+esc(x.output)+'</aside>').join('')+'</details>'
+}
+window.addEventListener('hashchange',route);route();fetch('/demo').then(r=>r.json()).then(d=>{data=d;d.models.encoder.examples.forEach(e=>$('cases').add(new Option(e.note)));show();let r=d.rag;$('metrics').innerHTML='<small>'+esc(r.store)+' · '+r.n+' extractive tests</small><strong>Hit@5 '+r.hit.toFixed(2)+' · MRR '+r.mrr.toFixed(2)+'</strong><br>Quote support '+r.quote_support.toFixed(2)+' among answered cases<details><summary>Test questions</summary>'+ '<table><tr><th>Question</th><th>Expected source</th><th>Rank</th></tr>'+r.rows.map(x=>'<tr><td>'+esc(x.question)+'</td><td>'+esc(x.expected)+'</td><td>'+(x.rank||'Miss')+'</td></tr>').join('')+'</table></details>'}).catch(e=>$('metrics').textContent='Could not load examples. Check the server window.')
+</script></html>
