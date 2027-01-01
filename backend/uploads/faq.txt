@@ -1,0 +1,10 @@
+Medication list|The medicine list is on page two of the sample discharge packet. It shows the prescription names and the written schedule.|Where is my medicine list?|What page has prescription names?
+Clinic appointment|The follow-up visit is on Friday at the outpatient desk. The appointment card shows the time.|When is my follow-up visit?|Where is my clinic appointment?
+Missing paperwork|For a replacement copy of lost discharge documents, contact the records office and quote the packet number.|Where can I get a replacement copy?|I lost my discharge documents
+Language support|A Telugu or Hindi interpreter can be requested at reception. Translation support is free in this example.|How do I request a Telugu interpreter?|Is Hindi translation free?
+Meal plan|The sample diet sheet is inside the green folder. It contains the food instructions written by the care team.|Where is the diet sheet?|Where are the food instructions?
+Activity limits|The activity page lists exercise restrictions and lifting limits. In the example, it is filed behind the meal plan.|Which page has lifting limits?|Where are exercise restrictions listed?
+Warning signs|The red box on the front page lists the warning signs and the emergency contact printed by the hospital.|Where are the warning signs?|Where is the emergency contact?
+Transport desk|The shuttle pickup point is outside gate three. The transport desk issues bus passes.|Where is shuttle pickup?|Who issues bus passes?
+Caregiver access|The caregiver needs the patient's written permission before the records office can share a copy with family.|What permission does a caregiver need?|Can family access the records?
+Visit checklist|Bring the discharge packet and appointment card to the review. The visit checklist also asks for a written list of questions.|What should I bring to the review?|What is on the visit checklist?
