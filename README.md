@@ -21,7 +21,7 @@ To stop the app, press **Ctrl+C** in the terminal. Next time, just double-click 
 
 ## 3. What is CareClarify?
 
-CareClarify helps patients and caregivers understand written instructions after a hospital visit. For example, “Avoid strenuous exertion” becomes “Avoid hard exercise”
+CareClarify helps patients and caregivers understand written instructions after a hospital visit. For example, “Avoid strenuous exertion” becomes “Avoid hard exercise.”
 
 - **Report explainer** groups instructions into medicines, diet, activity, follow-up visits and warning signs. Select **Listen** to hear the explanation.
 - **Ask a question** searches a fictional hospital guide and shows the sources behind its answer. It does not read your pasted note.
