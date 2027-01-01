@@ -9,3 +9,13 @@ dist/
 *.pth
 chroma_data/
 records/
+
+chroma_db/
+mongo_data/
+usage.jsonl
+!backend/models/*.pt
+*.original.html
+*.before-*.html
+*.updating
+*.log
+backup-review1/
